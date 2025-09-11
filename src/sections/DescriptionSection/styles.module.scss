@@ -1,0 +1,32 @@
+.MainContainer {
+  height: 100dvh;
+  width: 100dvw;
+  background-color: var(--color-light);
+  color: var(--color-dark);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 50px;
+}
+
+.ScrollContainer {
+  width: max-content;
+  font-size: clamp(4em, 15vw, 8em);
+  white-space: nowrap;
+  font-weight: 900;
+  transform: translateX(35%);
+  color: var(--color-primary);
+}
+
+.StaticContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.StaticTextCon {
+  max-width: 24em;
+  padding: 20px;
+}
