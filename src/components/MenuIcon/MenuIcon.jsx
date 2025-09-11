@@ -12,8 +12,8 @@ const MenuIcon = () => {
         hamburgerClick ? styles.active : ""
       }`}
     >
-      <div>Menu</div>
-      <div>Close</div>
+      <div>MENU</div>
+      <div>CLOSE</div>
     </div>
   );
 };

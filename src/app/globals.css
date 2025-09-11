@@ -64,4 +64,5 @@ body {
   background-color: var(--color-dark);
   font-family: "helveticaNeue";
   color: var(--color-light);
+  overflow-x: hidden;
 }

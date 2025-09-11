@@ -22,49 +22,53 @@ const NavMenu = () => {
       hasMounted.current = true;
       return;
     }
-    const tl = gsap.timeline();
+    const tl = gsap.timeline({ defaults: { ease: "power1.in" } });
     if (!hamburgerClick) {
       tl.to(NavLinkRefs.current, {
         yPercent: 0,
-        stagger: 0.06,
+        stagger: 0.02,
         ease: "cubic-bezier(0.76, 0, 0.24, 1)",
         duration: 0.9,
       })
-        .to(subRef.current, {
-          clipPath: "polygon(0% 0%, 100% 0%, 100% 0%, 0% 0%)",
-          duration: 0.7,
-          ease: "cubic-bezier(0.76, 0, 0.24, 1)",
-        })
+        .to(
+          subRef.current,
+          {
+            clipPath: "polygon(0% 0%, 100% 0%, 100% 0%, 0% 0%)",
+            duration: 0.7,
+          },
+          "-=0.7"
+        )
         .to(
           mainRef.current,
           {
             clipPath: "polygon(0% 0%, 100% 0%, 100% 0%, 0% 0%)",
             duration: 0.7,
-            ease: "cubic-bezier(0.76, 0, 0.24, 1)",
           },
-          "-=0.5"
+          "-=0.6"
         );
     } else {
       tl.to(mainRef.current, {
         clipPath: "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)",
         duration: 0.7,
-        ease: "cubic-bezier(0.76, 0, 0.24, 1)",
       })
         .to(
           subRef.current,
           {
             clipPath: "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)",
             duration: 0.7,
+          },
+          "-=0.6"
+        )
+        .to(
+          NavLinkRefs.current,
+          {
+            yPercent: 200,
+            stagger: 0.06,
             ease: "cubic-bezier(0.76, 0, 0.24, 1)",
+            duration: 0.9,
           },
           "-=0.5"
-        )
-        .to(NavLinkRefs.current, {
-          yPercent: 200,
-          stagger: 0.06,
-          ease: "cubic-bezier(0.76, 0, 0.24, 1)",
-          duration: 0.9,
-        });
+        );
     }
   }, [hamburgerClick]);
 
@@ -90,10 +94,20 @@ const NavMenu = () => {
       <LogoIcon />
       <div
         ref={mainRef}
-        style={{ height: isDesktop ? undefined : height }}
+        style={{
+          height: isDesktop ? undefined : height,
+        }}
         className={styles.MainContainer}
       >
-        <div ref={subRef} className={styles.SubContainer}>
+        <div
+          style={{
+            paddingBottom: isDesktop
+              ? ""
+              : "calc(2 * clamp(18px, 5vw, 30px) + calc(clamp(18px, 7vw, 24px) * 1.5))",
+          }}
+          ref={subRef}
+          className={styles.SubContainer}
+        >
           {/* Navigation Links Container */}
           <div className={styles.NavLinksCon}>
             {NavLinks.map((link, index) => (
