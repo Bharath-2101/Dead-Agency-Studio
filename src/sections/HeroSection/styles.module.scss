@@ -1,5 +1,7 @@
 .MainContianer {
   width: 100dvw;
+  background-color: var(--color-dark);
+  color: var(--color-light);
   padding: calc(2 * clamp(18px, 5vw, 30px) + calc(clamp(18px, 7vw, 24px) * 1.5))
     5vw;
 }

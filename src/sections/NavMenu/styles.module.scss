@@ -4,7 +4,7 @@
   left: 0;
   height: 100dvh;
   width: 100dvw;
-  background-color: white;
+  background-color: var(--color-overlay);
   z-index: 990;
   clip-path: polygon(0% 0%, 100% 0%, 100% 0%, 0% 0%);
 }
@@ -56,5 +56,6 @@
   line-height: 14px;
   .FooterLink {
     cursor: pointer;
+    color: var(--color-light);
   }
 }
