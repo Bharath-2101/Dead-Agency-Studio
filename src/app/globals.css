@@ -26,6 +26,7 @@
   --color-gray-dark: #878787;
   --color-gray-medium: #c5c5c5;
   --color-gray-light: #e9e9e9;
+  --color-overlay: #002a6d;
 
   --animation-fast: all 0.3s cubic-bezier(0.76, 0, 0.24, 1);
   --animation-regular: all 0.5s cubic-bezier(0.76, 0, 0.24, 1);
@@ -49,20 +50,20 @@ ul {
 
 ::selection {
   background-color: var(--color-secondary);
-  color: var(--color-white);
+  color: var(--color-black);
   text-shadow: none;
 }
 ::-moz-selection {
   background-color: var(--color-secondary);
-  color: var(--color-white);
+  color: var(--color-black);
   text-shadow: none;
 }
 
 html,
 body {
   width: 100dvw;
-  background-color: var(--color-dark);
+  background-color: var(--color-light);
   font-family: "helveticaNeue";
-  color: var(--color-light);
+  color: var(--color-dark);
   overflow-x: hidden;
 }

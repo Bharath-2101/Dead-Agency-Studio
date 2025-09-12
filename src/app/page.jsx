@@ -6,6 +6,7 @@ import React, { useEffect, useState } from "react";
 import Lenis from "lenis";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import gsap from "gsap";
+import Monologue from "@/sections/Monologue/Monologue";
 
 const page = () => {
   useEffect(() => {
@@ -39,6 +40,7 @@ const page = () => {
     <div>
       <HeroSection />
       <DescriptionSection />
+      <Monologue />
       <div className="h-[100dvh] w-[100dvw] bg-[#0d0d0d]"></div>
     </div>
   );

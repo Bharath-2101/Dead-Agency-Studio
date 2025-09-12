@@ -6,7 +6,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 50px;
+  gap: 80px;
 }
 
 .ScrollContainer {
@@ -15,7 +15,7 @@
   white-space: nowrap;
   font-weight: 900;
   transform: translateX(35%);
-  color: var(--color-primary);
+  color: var(--color-secondary);
 }
 
 .StaticContainer {
@@ -28,5 +28,30 @@
 
 .StaticTextCon {
   max-width: 24em;
-  padding: 20px;
+  padding: 10px;
+  position: relative;
+}
+
+.RoundUpCon {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+.CurlArrowCon {
+  position: absolute;
+  height: 80px;
+  width: 80%;
+  top: -80px;
+  left: 10%;
+  svg {
+    stroke: var(--color-dark);
+  }
+}
+.RoundUpSvg {
+  height: 100%;
+  width: 100%;
+  stroke: var(--color-primary);
 }
