@@ -1,0 +1,26 @@
+.MainContainer {
+  width: 100dvw;
+  padding: calc(2 * clamp(18px, 5vw, 30px) + calc(clamp(18px, 7vw, 24px) * 1.5))
+    0vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  // background-color: red;
+  position: relative;
+}
+
+.MonologueCon {
+  width: 100%;
+  font-size: clamp(26px, 7vw, 64px);
+  line-height: clamp(36px, 9.5vw, 70px);
+  font-weight: 100;
+  padding: 0px 5vw;
+}
+
+.Badge {
+  height: clamp(120px, 30vw, 200px);
+  aspect-ratio: 1;
+  position: absolute;
+  top: calc((clamp(120px, 30vw, 200px) / 2) * -1);
+  right: 5vw;
+}
