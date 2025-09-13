@@ -1,0 +1,32 @@
+.MainContainer {
+  width: 100dvw;
+  // position: relative;
+  background-color: var(--color-dark);
+}
+
+.Card {
+  // position: relative;
+  width: 100%;
+  background-color: var(--color-light);
+}
+
+.CardContentCon {
+  height: 25.5vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  border-top: 2px solid var(--color-dark);
+  border-bottom: 2px solid var(--color-dark);
+  border-left: none;
+  border-right: none;
+  padding: 0px 5vw;
+}
+
+.CardTitleCon {
+  font-size: clamp(64px, 19vw, 128px);
+  line-height: clamp(72px, 20vw, 136px);
+  font-family: "Obviously";
+  color: var(--color-dark);
+}
