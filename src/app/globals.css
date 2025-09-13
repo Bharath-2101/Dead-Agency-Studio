@@ -18,6 +18,12 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Obviously";
+  src: url(/fonts/ObviouslyCond-Black.otf) format("opentype");
+  font-display: swap;
+}
+
 :root {
   --color-primary: #2b67c7;
   --color-secondary: #74b343;
